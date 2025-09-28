@@ -1,0 +1,47 @@
+[
+    {
+        "id": "1",
+        "user": {
+            "username": "alex_travels",
+            "avatar": "avatar1"
+        },
+        "image": "story1",
+        "viewed": false
+    },
+    {
+        "id": "2",
+        "user": {
+            "username": "sarah_photos",
+            "avatar": "avatar2"
+        },
+        "image": "story2",
+        "viewed": false
+    },
+    {
+        "id": "3",
+        "user": {
+            "username": "mike_food",
+            "avatar": "avatar3"
+        },
+        "image": "story3",
+        "viewed": false
+    },
+    {
+        "id": "4",
+        "user": {
+            "username": "emma_art",
+            "avatar": "avatar4"
+        },
+        "image": "story4",
+        "viewed": false
+    },
+    {
+        "id": "5",
+        "user": {
+            "username": "david_nature",
+            "avatar": "avatar5"
+        },
+        "image": "story5",
+        "viewed": false
+    }
+]
